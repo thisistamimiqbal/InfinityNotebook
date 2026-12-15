@@ -1,7 +1,8 @@
 const express = require("express");
 const router = express.Router();
+const authenticateUser = require("../utils/authenticate");
 
-router.get("/", (req, res) => {
+router.get("/", authenticateUser, (req, res) => {
   res.json([]);
 });
 
